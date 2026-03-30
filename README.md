@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # E-Commerce Sales Analytics Project - Complete Guide
 
 ## 📊 PROJECT OVERVIEW
@@ -516,3 +517,6 @@ For questions about specific analyses, refer to:
 - **Strategic Direction**: `RECOMMENDATIONS_AND_NEXT_STEPS.md`
 - **Interactive Exploration**: `output_analysis/E-Commerce_Dashboard.html`
 - **Executive Summary**: `output_analysis/E-Commerce_Analytics_Report.pdf`
+=======
+# data-analysis-workshop
+>>>>>>> a7be7a47553a9217fbfa9a25db438e5889d20b67
