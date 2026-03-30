@@ -1,0 +1,21 @@
+Act as a Data Analyst , who is experienced in e-commerce data analytics.
+You are an expert in Python programming for data analytics and dashboard development.
+Read this data and do the following things for me using python :
+1. Create .venv using python in the same workspace.
+2. Use that environment and install all the libraries needed for upcoming to do list.
+3. Read the data and do some Exploratory Data Analysis.
+4. Do the four dimensions of Data Analytics.
+  (i). Data Distribution
+  (ii). Data Composition
+  (iii). Data Relationship
+  (iv). Data Comparison
+5. Do all kind of analysis such as Univariate , bi-variate and multi-variate analysis.
+6. Perform Statistical Analysis and show the results of comparison and other dimensional graphs as well.
+7. Choose best color palette for making graphs for the data which are more professional than anyone can think.
+8. Create an interactive dashboard in html file using those plots created above.
+9. all plots should be interactive and meaningful for e-commerce data analysis.
+10. Create pages inside the html file to refine the data analytics report.
+11. Interprete the plots just below each figure and write down the key findings from each analysis.
+12. Create a comprehensive step by step guide in .md file as well.
+13. Creare a standalone html file as well as pdf file for our users to understand better.
+14. Let me know what else can I do for this data analytics report.  

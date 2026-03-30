@@ -1,0 +1,13 @@
+================================================================================
+EXPLORATORY DATA ANALYSIS REPORT
+================================================================================
+
+Dataset Overview:
+Shape: (2000, 20)
+Date Range: 2023-01-02 to 2025-12-31
+
+Key Metrics:
+Total Revenue: $484,559.34
+Total Profit: $158,872.32
+Average Order Value: $242.28
+Profit Margin: 32.79%
